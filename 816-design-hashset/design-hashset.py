@@ -1,22 +1,20 @@
 class MyHashSet:
 
     def __init__(self):
-        self.n=10000
-        self.arr=[[] for _ in range(self.n)]
+        self.data=[]
 
     def add(self, key: int) -> None:
-        idx=key%self.n
-        if key not in self.arr[idx]:
-            self.arr[idx].append(key)
+        if key not in self.data:
+            self.data.append(key)
 
     def remove(self, key: int) -> None:
-        idx=key%self.n
-        if key in self.arr[idx]:
-            self.arr[idx].remove(key)
+        if key in self.data:
+            self.data.remove(key)
 
     def contains(self, key: int) -> bool:
-        idx=key%self.n
-        return key in self.arr[idx]
+        if key in self.data:
+            return True
+        return False
 
 
 # Your MyHashSet object will be instantiated and called as such:
