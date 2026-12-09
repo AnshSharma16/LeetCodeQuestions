@@ -12,9 +12,7 @@ class MyHashSet:
             self.data.remove(key)
 
     def contains(self, key: int) -> bool:
-        if key in self.data:
-            return True
-        return False
+        return key in self.data
 
 
 # Your MyHashSet object will be instantiated and called as such:
